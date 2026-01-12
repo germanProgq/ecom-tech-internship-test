@@ -1,0 +1,15 @@
+{
+  "name": "logstats",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Streaming log statistics CLI",
+  "main": "src/logstats.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/logstats.js",
+    "genlog": "node bin/genlog.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
